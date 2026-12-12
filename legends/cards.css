@@ -1,0 +1,43 @@
+.k-face {background-size:504% 303%;background-position:var(--x) var(--y);background-image:var(--sheet);background-repeat:no-repeat;background-color:#0e2c20;aspect-ratio:1;display:block;width:100%}
+.k-avatar{border-radius:50%;box-shadow:0 0 0 2px #032418,0 0 0 4px #f1cf76}
+.k-card{container-type:inline-size;display:block;position:relative;overflow:hidden;width:100%;border-radius:7% 7% 14% 14% / 5% 5% 7% 7%;color:#fff4cb;background:linear-gradient(130deg,#8d571b,#ffe99b 22%,#a6691f 38%,#fff3bf 62%,#8c5720 82%,#ffcf64);isolation:isolate;text-align:center;font-family:Impact,BebasNeue_400Regular,sans-serif;direction:ltr}
+.k-card:before{content:"";position:absolute;inset:1.5%;background:#061c18;border-radius:inherit;z-index:-1}
+.k-card .k-face{width:94%;margin:3% 3% 0;border-radius:6% 6% 0 0;mask-image:linear-gradient(#000 77%,transparent)}
+.k-card b{position:absolute;top:5%;left:4%;font:normal 14cqw/1 Impact,BebasNeue_400Regular,sans-serif;padding:2% 3%;color:#ffe5a2;background:#031611db;border-bottom:2px solid var(--kit);border-radius:2px}
+.k-card strong{display:block;font:normal 12cqw/1.1 Impact,BebasNeue_400Regular,sans-serif;text-transform:uppercase;margin:-2% 0 4%;position:relative;letter-spacing:.02em}
+.k-card small{display:block;font:bold 5.5cqw/1.3 system-ui;letter-spacing:.13em;text-transform:uppercase;color:#f8d676;padding-bottom:8%}
+.k-card small:before,.k-card small:after{content:"";display:inline-block;width:13%;height:.28em;background:var(--kit);vertical-align:middle;margin:0 5%}
+.k-card:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(116deg,transparent 35%,#fff6d2 48%,#ffe88c88 50%,transparent 60%) -140% 0/240% 100%;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);padding:2.2%;border-radius:inherit}
+.k-card.active:after,button:hover .k-card:after{animation:kshine 3s infinite ease-in-out}
+@keyframes kshine{to{background-position:140% 0}}
+@media(prefers-reduced-motion:reduce){.k-card:after{animation:none!important}}
+.k-messi{--sheet:url(one.png);--x:0.1%;--y:0.3%;--kit:#88cce7}
+.k-pele{--sheet:url(one.png);--x:25.05%;--y:0.3%;--kit:#f4cb35}
+.k-maradona{--sheet:url(one.png);--x:50%;--y:0.3%;--kit:#8ed5ef}
+.k-cristiano{--sheet:url(one.png);--x:74.94999999999999%;--y:0.3%;--kit:#b7313c}
+.k-cruyff{--sheet:url(one.png);--x:99.89999999999999%;--y:0.3%;--kit:#f57428}
+.k-zidane{--sheet:url(one.png);--x:0.1%;--y:50%;--kit:#295ba7}
+.k-beckenbauer{--sheet:url(one.png);--x:25.05%;--y:50%;--kit:#f4f1e9}
+.k-ronaldo{--sheet:url(one.png);--x:50%;--y:50%;--kit:#f0ce36}
+.k-distefano{--sheet:url(one.png);--x:74.94999999999999%;--y:50%;--kit:#f3f0e6}
+.k-puskas{--sheet:url(one.png);--x:99.89999999999999%;--y:50%;--kit:#b9303d}
+.k-ronaldinho{--sheet:url(one.png);--x:0.1%;--y:99.7%;--kit:#f1cc34}
+.k-platini{--sheet:url(one.png);--x:25.05%;--y:99.7%;--kit:#305dbe}
+.k-garrincha{--sheet:url(one.png);--x:50%;--y:99.7%;--kit:#f3d038}
+.k-maldini{--sheet:url(one.png);--x:74.94999999999999%;--y:99.7%;--kit:#2874ba}
+.k-xavi{--sheet:url(one.png);--x:99.89999999999999%;--y:99.7%;--kit:#b52f3d}
+.k-iniesta{--sheet:url(two.png);--x:0.1%;--y:0.3%;--kit:#b73737}
+.k-eusebio{--sheet:url(two.png);--x:25.05%;--y:0.3%;--kit:#bd3439}
+.k-best{--sheet:url(two.png);--x:50%;--y:0.3%;--kit:#338353}
+.k-basten{--sheet:url(two.png);--x:74.94999999999999%;--y:0.3%;--kit:#ec792d}
+.k-henry{--sheet:url(two.png);--x:99.89999999999999%;--y:0.3%;--kit:#2f5caa}
+.k-yashin{--sheet:url(two.png);--x:0.1%;--y:50%;--kit:#242a30}
+.k-buffon{--sheet:url(two.png);--x:25.05%;--y:50%;--kit:#e7b031}
+.k-baresi{--sheet:url(two.png);--x:50%;--y:50%;--kit:#2c6eaa}
+.k-moore{--sheet:url(two.png);--x:74.94999999999999%;--y:50%;--kit:#f2ede3}
+.k-charlton{--sheet:url(two.png);--x:99.89999999999999%;--y:50%;--kit:#ba343b}
+.k-matthaus{--sheet:url(two.png);--x:0.1%;--y:99.7%;--kit:#f0eee5}
+.k-modric{--sheet:url(two.png);--x:25.05%;--y:99.7%;--kit:#f1ede4}
+.k-zico{--sheet:url(two.png);--x:50%;--y:99.7%;--kit:#f1c93b}
+.k-romario{--sheet:url(two.png);--x:74.94999999999999%;--y:99.7%;--kit:#f3cd37}
+.k-neymar{--sheet:url(two.png);--x:99.89999999999999%;--y:99.7%;--kit:#f2ce3a}

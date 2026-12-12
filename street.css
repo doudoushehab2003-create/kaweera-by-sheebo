@@ -240,3 +240,18 @@
 #root [data-testid=rule] .kw-mark {width:1.24em; height:1.24em}
 #root [data-testid=club-tools] .kw-mark {width:1.35em; height:1.35em}
 #root [data-testid=fixture] .kw-mark {transform:rotate(-5deg)}
+
+/* Keep the answers visible while replaying the shot over the question. */
+.shot-replay {
+  position:absolute; inset:0; pointer-events:none; z-index:40;
+  display:flex; align-items:flex-start; justify-content:center;
+  padding-top:clamp(5px,8dvh,84px);
+}
+.shot-replay canvas {
+  width:min(94vw,720px,76dvh); aspect-ratio:16 / 9; height:auto;
+  box-shadow:0 5px 28px #00160ec9; border:2px solid #ffdd81;
+  border-radius:5px; opacity:0;
+}
+#root [data-testid=legend-grid] {display:grid; grid-template-columns:repeat(3,minmax(0,1fr))}
+#root [data-testid=legend-grid]>button {min-width:0!important; width:100%!important; padding:5px!important; border-radius:7px!important}
+@media(max-width:380px){#root [data-testid=legend-grid]{grid-template-columns:repeat(2,minmax(0,1fr))}}
