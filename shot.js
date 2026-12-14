@@ -112,7 +112,8 @@
     const start=performance.now();
     let raf;
     function draw(now){
-      const seconds=(now-start)/1000,t=reduced?.81:seconds;
+      // The first frame can be timestamped before the click that started this shot.
+      const seconds=Math.max(0,now-start)/1000,t=reduced?.81:seconds;
       const end=reduced?.8:1.48;
       if(seconds>=end){done();return}
       canvas.style.opacity=String(Math.min(1,seconds*17,(end-seconds)*6));
